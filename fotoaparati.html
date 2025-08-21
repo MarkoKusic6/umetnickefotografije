@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Početna</title>
+</head>
+<body style="background-color: rgb(101, 119, 172);">
+    <header>
+        <img src="slike/header.jpg" id="header">
+        <h1 class="naslov">Umetničke fotografije</h1>
+        <img src="slike/logo.png" id="logo">
+        <style>
+            body{
+                margin: 0;
+            }
+            #header{
+               width: 100%;
+               height: 200px;
+              
+            }
+           .naslov{
+            position: absolute; 
+            top: 50px; 
+            left: 570px; 
+            letter-spacing:3px ;
+            color: #154D71;
+            font-size: 50px;
+           }
+           #logo{
+             width: 200px;
+            height: 200px;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+           }
+        </style>
+    </header>
+    <nav>
+        <a href="index.html">Pocetna</a>
+        <a href="galerija.html">Galerija</a>
+        <a href="fotoaparati.html">Fotoaparati</a>
+        <a href="ofotografiji.html">O fotografiji</a>
+        <a href="kontakt.html">Kontakt</a>
+    </nav>
+    <style>
+        nav{
+            background-color: #154D71;
+            padding: 10px;
+            text-align: center;
+        }
+        a{
+            text-decoration: none;
+            color: aliceblue;
+            margin: 10px;
+            font-size: 20px;
+        }
+    </style>
+    <h1 id="okej">Fotoaparati</h1>
+    <img src="slike/fotoaparat.png" id="prva">
+    <img src="slike/slr.png" id="druga">
+    <style>
+        #okej{
+            text-align: center;
+            color: #154D71;
+        }
+        #prva{
+            width: 400px;
+            height: 380px;
+            position: absolute;
+            left: 300px;
+        }
+        #druga{
+            width:500px ;
+            height: 380px;
+            position: absolute;
+            left: 800px;
+        }
+    </style>
+    <table>
+        <tr>
+            <th colspan="4">Dve vrste fotoaparata</th>
+        </tr>
+        <tr>
+            <th rowspan="2">Kompaktni fotoaparati</th>
+            <td>Koristi se za jednostavniju upotrebu.</td>
+        </tr>
+        <tr>
+            <td>"Point-and-shoot-camera"</td>
+        </tr>
+        <tr>
+            <th rowspan="2">SLR/DSLR aparati</th>
+            <td>Koriste se za profesionalnu upotrebu.</td>
+        </tr>
+        <tr>
+            <td>SLR = Single Lens Reflex<br>DSLR = Digital Single Lens Reflex</td>
+        </tr>
+    </table>
+    <style>
+        table,td,tr,th{
+            border: 2px solid white;
+            border-collapse: collapse;
+            font-size: 40px;
+        }
+        th{
+            color: #154D71;
+        }
+        td{
+            color: lightblue;
+        }
+        table{
+            position: absolute;
+            top: 720px;
+            left: 330px;
+        }
+    </style>
+
+    
+    
+</body>
+</html>
